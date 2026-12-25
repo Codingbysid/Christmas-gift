@@ -29,7 +29,14 @@ export const viewport: Viewport = {
   colorScheme: "dark",
 };
 
+const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: "The Great Perhaps — For Savannah",
   description:
     "Contact Sheet No. 01 — Roll 01, Dec 25, 2026. A 35mm darkroom proof sheet curated for Savannah.",
