@@ -38,11 +38,11 @@ export const FRAMES: Frame[] = [
   {
     id: "frame-01",
     edgeCode: "01A",
-    src: "/frames/frame-01.svg",
-    alt: "Roll 01, Frame 01A — awaiting scan placeholder",
+    src: "/frames/frame-01.webp",
+    alt: "Roll 01, Frame 01A — Exhibit A for why I stayed up way too late this week.",
     caption: "Exhibit A for why I stayed up way too late this week.",
     isSelect: true,
-    isPlaceholder: true,
+    isPlaceholder: false,
     metadata: {
       stock: "PORTRA 400",
       aperture: "f/2.0",
@@ -53,11 +53,11 @@ export const FRAMES: Frame[] = [
   {
     id: "frame-02",
     edgeCode: "02A",
-    src: "/frames/frame-02.svg",
-    alt: "Roll 01, Frame 02A — awaiting scan placeholder",
+    src: "/frames/frame-02.webp",
+    alt: "Roll 01, Frame 02A — Unfairly photogenic. Zero notes.",
     caption: "Unfairly photogenic. Zero notes.",
     isSelect: false,
-    isPlaceholder: true,
+    isPlaceholder: false,
     metadata: {
       stock: "PORTRA 400",
       aperture: "f/2.8",
@@ -68,11 +68,11 @@ export const FRAMES: Frame[] = [
   {
     id: "frame-03",
     edgeCode: "03A",
-    src: "/frames/frame-03.svg",
-    alt: "Roll 01, Frame 03A — awaiting scan placeholder",
+    src: "/frames/frame-03.webp",
+    alt: "Roll 01, Frame 03A — Still don't know how we're only seven days in.",
     caption: "Still don't know how we're only seven days in.",
     isSelect: false,
-    isPlaceholder: true,
+    isPlaceholder: false,
     metadata: {
       stock: "PORTRA 400",
       aperture: "f/1.4",
@@ -83,11 +83,11 @@ export const FRAMES: Frame[] = [
   {
     id: "frame-04",
     edgeCode: "04A",
-    src: "/frames/frame-04.svg",
-    alt: "Roll 01, Frame 04A — awaiting scan placeholder",
+    src: "/frames/frame-04.webp",
+    alt: "Roll 01, Frame 04A — Easily the best plot twist of December.",
     caption: "Easily the best plot twist of December.",
     isSelect: true,
-    isPlaceholder: true,
+    isPlaceholder: false,
     metadata: {
       stock: "PORTRA 400",
       aperture: "f/2.0",
@@ -98,11 +98,11 @@ export const FRAMES: Frame[] = [
   {
     id: "frame-05",
     edgeCode: "05A",
-    src: "/frames/frame-05.svg",
-    alt: "Roll 01, Frame 05A — awaiting scan placeholder",
+    src: "/frames/frame-05.webp",
+    alt: "Roll 01, Frame 05A — Time zones: 1/5 stars. This picture: 5/5.",
     caption: "Time zones: 1/5 stars. This picture: 5/5.",
     isSelect: false,
-    isPlaceholder: true,
+    isPlaceholder: false,
     metadata: {
       stock: "PORTRA 400",
       aperture: "f/2.8",
@@ -113,11 +113,11 @@ export const FRAMES: Frame[] = [
   {
     id: "frame-06",
     edgeCode: "06A",
-    src: "/frames/frame-06.svg",
-    alt: "Roll 01, Frame 06A — awaiting scan placeholder",
+    src: "/frames/frame-06.webp",
+    alt: "Roll 01, Frame 06A — Favorite frame on the roll.",
     caption: "Favorite frame on the roll.",
     isSelect: true,
-    isPlaceholder: true,
+    isPlaceholder: false,
     metadata: {
       stock: "PORTRA 400",
       aperture: "f/1.4",

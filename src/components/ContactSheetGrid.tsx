@@ -50,12 +50,12 @@ export function ContactSheetGrid({
               />
 
               {/* Negative frame viewport */}
-              <div className="relative aspect-[4/3] w-full overflow-hidden border-y border-[#262629] bg-[#0A0A0B]">
+              <div className="relative flex aspect-square w-full items-center justify-center overflow-hidden border-y border-[#262629] bg-[#0A0A0B] p-3">
                 <img
                   src={frame.src}
                   alt={frame.alt}
                   loading="lazy"
-                  className="h-full w-full object-cover brightness-[0.92] contrast-[1.03] transition-all duration-500 ease-out group-hover:scale-[1.02] group-hover:brightness-100"
+                  className="max-h-full max-w-full object-contain brightness-[0.94] contrast-[1.03] transition-all duration-500 ease-out group-hover:scale-[1.02] group-hover:brightness-100"
                 />
 
                 {/* Crimson grease-pencil corner crop marks for SELECT frames */}
